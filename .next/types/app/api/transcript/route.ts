@@ -1,4 +1,4 @@
-// File: C:\Users\Vishn\OneDrive\Desktop\Dev\videoTranscription\nextTube\app\api\transcript\route.ts
+// File: C:\Users\Vishn\OneDrive\Desktop\Dev\videoTranscription\originalApp\tubeApp\app\api\transcript\route.ts
 import * as entry from '../../../../../app/api/transcript/route.js'
 import type { NextRequest } from 'next/server.js'
 

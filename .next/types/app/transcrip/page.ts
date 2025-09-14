@@ -1,4 +1,4 @@
-// File: C:\Users\Vishn\OneDrive\Desktop\Dev\videoTranscription\nextTube\app\transcrip\page.tsx
+// File: C:\Users\Vishn\OneDrive\Desktop\Dev\videoTranscription\originalApp\tubeApp\app\transcrip\page.tsx
 import * as entry from '../../../../app/transcrip/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

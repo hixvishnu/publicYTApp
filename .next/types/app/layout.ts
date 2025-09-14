@@ -1,4 +1,4 @@
-// File: C:\Users\Vishn\OneDrive\Desktop\Dev\videoTranscription\nextTube\app\layout.tsx
+// File: C:\Users\Vishn\OneDrive\Desktop\Dev\videoTranscription\originalApp\tubeApp\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
